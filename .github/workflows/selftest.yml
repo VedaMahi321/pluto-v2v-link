@@ -1,0 +1,13 @@
+name: selftest
+on: [push, pull_request]
+jobs:
+  modem:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy
+      - run: python v2v_link.py --selftest
+      - run: python v2v_demod_cfo.py
