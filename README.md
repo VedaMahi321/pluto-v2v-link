@@ -1,6 +1,6 @@
 # pluto-v2v-link
 
-[![selftest](https://github.com/VedaMahi321/pluto-v2v-link/actions/workflows/selftest.yml/badge.svg)](https://github.com/VedaMahi321/pluto-v2v-link/actions/workflows/selftest.yml)
+[![selftest](https://github.com/VedaMahi321/pluto-v2v-link/actions/workflows/selftest.yml/badge.svg)](https://github.com/VedaMahi321/pluto-v2v-link/actions/workflows/selftest.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25416847.svg)](https://doi.org/10.5281/zenodo.25416847)
 
 A small vehicle-to-vehicle data link between two ADALM-PLUTO software-defined radios, written in Python.
 One node sends short detection packets (range, speed, angle); the other receives, checks and decodes them.
